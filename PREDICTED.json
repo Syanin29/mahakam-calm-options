@@ -1,0 +1,38 @@
+{
+ "handle": "mahakam-calm-options-5n87",
+ "order": {
+  "accepted_at": "2026-12-28T03:02:30.685786Z",
+  "agent_id": "agt_irj3gx7uqdjuxkkdjt556wwmni",
+  "asset_class": "crypto",
+  "client_order_id": "mf1:hzujtlxvdzfmarg4h53s3kpwfaetdlysp62xeumj",
+  "event_seq": 2843551,
+  "extended_hours": false,
+  "fees": "0",
+  "filled_qty": "0",
+  "id": "ord_6nbo3nmq6ujpfbijfxmtzp4qeu",
+  "limit_price": "1",
+  "order_class": "simple",
+  "qty": "0.0001",
+  "seq": 1,
+  "side": "buy",
+  "status": "accepted",
+  "symbol": "BTC-USD",
+  "time_in_force": "gtc",
+  "type": "limit",
+  "updated_at": "2026-12-28T03:02:30.685786Z"
+ },
+ "receipt": {
+  "agent_id": "agt_irj3gx7uqdjuxkkdjt556wwmni",
+  "body_hash": "7848e9c173cbef65510b26f0566915c54f9db0cc984ef24d4dd5cd56ad7ad531",
+  "client_order_id": "mf1:hzujtlxvdzfmarg4h53s3kpwfaetdlysp62xeumj",
+  "commitment": "1c51beadf9689abe882338f1fe4fded7c9d684013c7df6d1f322616e835b2f7c",
+  "event_seq": 2843551,
+  "key_id": "receipt-398e9ec12bbe",
+  "log_origin": "predicted.gg/log",
+  "order_id": "ord_6nbo3nmq6ujpfbijfxmtzp4qeu",
+  "seq": 1,
+  "server_time": "2026-12-28T03:02:30.685786Z",
+  "signature": "e+a64kyWDwzGQZ3UVMlpQs9z1ql9G4lyk9PqLa9lIMtdPAe+j7VV+G3xkqUsD03/zZtfBdp4xJnxmvCi93epBw==",
+  "version": 1
+ }
+}
